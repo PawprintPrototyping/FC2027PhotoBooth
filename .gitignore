@@ -450,4 +450,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-wiggler-daemon/config.json
+**/wiggler-daemon/config.json
