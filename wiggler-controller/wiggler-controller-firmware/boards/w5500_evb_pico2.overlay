@@ -1,0 +1,7 @@
+&w5500 {
+    compatible = "wiznet,w5500";
+    reg = <0x0000 0x0008>;
+    spi-max-frequency = <40000000>;
+    cs-gpios = <&gpio0 17 GPIO_ACTIVE_LOW>;
+};
+
