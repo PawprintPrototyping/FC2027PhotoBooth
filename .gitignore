@@ -452,3 +452,8 @@ __marimo__/
 
 **/wiggler-daemon/config.json
 **/wiggler-controller-firmware/bootloader
+**/wiggler-controller-firmware/.west
+**/wiggler-controller-firmware/modules
+**/wiggler-controller-firmware/tools
+**/wiggler-controller-firmware/zephyr
+**/wiggler-controller-firmware/doc
