@@ -1,6 +1,7 @@
-#!/bin/sh
-
-# I am too cheap to pay for pycharm pro so I am just using rsync to sync
-# everything
-
-rsync -avz --exclude .git/ --exclude .gitignore --exclude .idea --exclude .venv --exclude .pytest_cache --exclude **/__pycache__ . pi@192.168.1.100:/home/pi/wiggler-daemon
+1. IMPORTANT: Insert the hot air gun into holder on the side of the unit. If the hot air gun is not mounted in the holder, it cannot be programmed.
+2. Turn on the Hot Air Power Switch on the lower left hand side of the unit - the LED display will show the last used hot air temperature for about 1 second and then change to “- - -”. This means the hot air gun is ready to be programmed.
+3. Push the ENTER button - the first digit (of 3) will start blinking. Push the UP or DOWN button to select the first digit of the temperature and then push ENTER. The second digit (of 3) will start blinking. Push the UP or DOWN button to select the second digit of the temperature and then push ENTER. The third digit (of 3) will start blinking. Push the UP or DOWN button to select the third digit of the temperature and then push ENTER. Once the ENTER button has been pushed for the forth time, the LED Display will show “- - -”. The hot air gun is now in the Standby State and set at the programmed temperature.
+4. When the hot air gun is removed from the holder it will ramp up to the programmed temperature in about 5 to 8 seconds.
+5. When the hot air gun is not in use- set it back in the holster, it will keep running until the temperature gets back down to 100°C and then shut off.
+6. When the hot air gun is removed again from the holder it will ramp up to the programmed temperature in about 5 to 8 seconds. This is a safety feature built into the unit.
+7. To turn the hot air gun completely off - turn off the power switch
