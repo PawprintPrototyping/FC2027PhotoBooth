@@ -29,3 +29,11 @@ class RingLight:
                 self._pixels[led] = (led_value, led_value, led_value)
                 self._pixels.show()
                 await asyncio.sleep(inter_pixel_wait_time)
+
+    async def all_on(self):
+        self._pixels.fill((255, 255, 255))
+        self._pixels.show()
+
+    async def all_off(self):
+        self._pixels.fill((0, 0, 0))
+        self._pixels.show()

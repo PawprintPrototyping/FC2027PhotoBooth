@@ -1,6 +1,6 @@
 import logging
 import typing
-from .camera import take_photo, create_gif, create_pngs
+from .peripherals.camera import take_photo, create_gif, create_pngs
 from .config import CONFIG
 from .tbot import send_photo, send_video
 from .stats import STATISTICS

@@ -14,6 +14,10 @@ class Config:
     artifacts_location: Path
     channel_id: int
     cameras: typing.Tuple[int, ...]
+    button_pin: int
+    button_led_pin: int
+    ring_light_leds: int
+
 
     @staticmethod
     def from_config_file(config_file: Path) -> Config:
@@ -27,8 +31,10 @@ class Config:
             telegram_api_key=config_dict["telegram_bot_api_key"],
             artifacts_location=Path(config_dict["artifacts_location"]),
             channel_id=int(config_dict["channel_id"]),
-            cameras=tuple([int(camera) for camera in config_dict["cameras"].split(",")])
-
+            cameras=tuple([int(camera) for camera in config_dict["cameras"].split(",")]),
+            button_pin=int(config_dict["button_pin"]),
+            button_led_pin=int(config_dict["button_led_pin"]),
+            ring_light_leds=int(config_dict["ring_light_leds"])
         )
 
 CONFIG = Config.from_config_file(Path(__file__).parent.resolve()/ Path("config.json"))
